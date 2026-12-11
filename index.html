@@ -4,9 +4,9 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Afroz Khan | Full-Stack Developer</title>
+    <title>Afroz Khan | Software Engineer</title>
     <meta name="description"
-        content="Afroz Khan portfolio showcasing full-stack development, fintech systems, web3 products, and AI-assisted engineering workflows.">
+        content="Afroz Khan portfolio showcasing Python and Django systems, Claude AI automation, keyword monetization platforms, search workflows, web3 products, and full-stack engineering work.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -542,7 +542,6 @@
             text-shadow: 0 0 24px rgba(89, 240, 214, 0.16);
         }
 
-        .about-grid,
         .contact-grid {
             display: grid;
             grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
@@ -550,76 +549,65 @@
         }
 
         .about-card {
-            padding: 34px;
+            gap: 24px;
+            padding: 28px;
         }
 
         .about-layout {
             display: grid;
-            grid-template-columns: minmax(250px, 0.8fr) minmax(0, 1.2fr);
-            gap: 34px;
-            align-items: start;
+            gap: 20px;
         }
 
-        .about-side-label {
-            margin: 0 0 14px;
+        .about-copy {
+            margin: 0;
+            color: var(--muted);
+            font-size: 0.98rem;
+            line-height: 1.76;
+        }
+
+        .about-role {
+            display: grid;
+            gap: 8px;
+            margin: -2px 0 2px;
+        }
+
+        .about-role-label {
+            margin: 0;
             color: var(--accent);
-            font-size: 0.9rem;
+            font-size: 0.78rem;
             font-weight: 800;
             letter-spacing: 0.16em;
             text-transform: uppercase;
         }
 
-        .about-side-title {
-            margin: 0 0 12px;
-            font-family: "Space Grotesk", sans-serif;
-            font-size: clamp(2rem, 4vw, 3rem);
-            line-height: 1.05;
-        }
-
-        .about-side-company {
-            margin: 0 0 20px;
-            color: var(--accent);
-            font-size: 1.3rem;
-            font-weight: 700;
-        }
-
-        .about-side-copy,
-        .about-main-copy {
+        .about-role-title {
             margin: 0;
-            color: var(--muted);
-            line-height: 1.85;
+            color: #eef7ff;
+            font-family: "Space Grotesk", sans-serif;
+            font-size: clamp(1.34rem, 1.9vw, 1.72rem);
+            line-height: 1.2;
+            letter-spacing: -0.02em;
         }
 
-        .about-side-copy+.about-side-copy {
-            margin-top: 16px;
+        .about-intro {
+            max-width: 980px;
         }
 
-        .about-main {
-            display: grid;
-            gap: 18px;
+        .about-copy--strong {
+            color: #eef7ff;
         }
 
-        .about-pills {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-            margin-top: 10px;
+        .about-summary-grid {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
         }
 
-        .about-pill {
-            padding: 10px 15px;
-            border-radius: 999px;
-            border: 1px solid rgba(89, 240, 214, 0.24);
-            background: rgba(255, 255, 255, 0.02);
-            color: #dce8f8;
-            font-size: 0.92rem;
-            transition: transform 180ms ease, border-color 180ms ease, background 180ms ease;
+        .about-summary-grid .project-meta-item {
+            min-height: 100%;
         }
 
-        .about-pill:hover {
-            transform: translateY(-3px);
-            border-color: rgba(89, 240, 214, 0.38);
-            background: rgba(89, 240, 214, 0.08);
+        .about-summary-grid .project-meta-item strong {
+            font-size: 0.95rem;
+            line-height: 1.58;
         }
 
         .panel {
@@ -849,7 +837,23 @@
 
         .project-showcase {
             display: grid;
-            gap: 48px;
+            gap: 28px;
+        }
+
+        .project-showcase--grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            align-items: stretch;
+        }
+
+        .project-collection-head {
+            display: grid;
+            gap: 10px;
+            margin: 8px 0 24px;
+        }
+
+        .project-collection-copy {
+            max-width: 760px;
+            margin: 0;
         }
 
         .project-feature {
@@ -857,6 +861,39 @@
             grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
             gap: 34px;
             align-items: stretch;
+        }
+
+        .project-feature--card {
+            position: relative;
+            overflow: hidden;
+            min-height: 100%;
+            padding: 24px;
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            background:
+                linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.02)),
+                rgba(255, 255, 255, 0.02);
+            box-shadow: var(--shadow);
+            grid-template-columns: 1fr;
+            gap: 20px;
+            transition: transform 260ms ease, box-shadow 260ms ease, border-color 260ms ease, background 260ms ease;
+        }
+
+        .project-feature--card::after {
+            content: "";
+            position: absolute;
+            inset: auto -36px -72px auto;
+            width: 170px;
+            height: 170px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(89, 240, 214, 0.12), transparent 72%);
+            pointer-events: none;
+        }
+
+        .project-feature--card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(89, 240, 214, 0.26);
+            box-shadow: 0 34px 88px rgba(0, 0, 0, 0.34);
         }
 
         .project-feature--reverse .project-copy {
@@ -872,6 +909,11 @@
             gap: 16px;
             align-content: center;
             min-width: 0;
+        }
+
+        .project-feature--card .project-copy {
+            gap: 12px;
+            align-content: start;
         }
 
         .project-copy .project-type {
@@ -921,21 +963,34 @@
             transition: color 220ms ease, transform 220ms ease;
         }
 
+        .project-feature--card .project-copy h3 {
+            font-size: clamp(1.55rem, 2.2vw, 2.2rem);
+            line-height: 1.12;
+        }
+
+        .project-context {
+            margin: -4px 0 2px;
+            color: #e6f0fb;
+            font-size: 0.94rem;
+            font-weight: 600;
+            line-height: 1.5;
+        }
+
         .project-copy p {
             margin: 0;
             color: var(--muted);
-            line-height: 1.82;
+            line-height: 1.72;
         }
 
         .project-bullets {
             margin: 0;
             padding-left: 22px;
             color: #dce8f8;
-            line-height: 1.78;
+            line-height: 1.64;
         }
 
         .project-bullets li+li {
-            margin-top: 10px;
+            margin-top: 8px;
         }
 
         .project-visual {
@@ -947,6 +1002,105 @@
             box-shadow: var(--shadow);
             min-width: 0;
             transition: transform 260ms ease, box-shadow 260ms ease, border-color 260ms ease;
+        }
+
+        .project-feature--card .project-visual {
+            min-height: 220px;
+            border-radius: 26px;
+            padding: 18px;
+            display: grid;
+            gap: 14px;
+            align-content: start;
+            background:
+                radial-gradient(circle at top left, rgba(89, 240, 214, 0.16), transparent 34%),
+                radial-gradient(circle at bottom right, rgba(140, 184, 255, 0.16), transparent 30%),
+                linear-gradient(155deg, rgba(10, 22, 42, 0.98), rgba(7, 17, 32, 0.92));
+        }
+
+        .project-feature--legacy .project-visual {
+            min-height: 190px;
+        }
+
+        .project-signal-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .project-signal-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 7px 11px;
+            border-radius: 999px;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            background: rgba(255, 255, 255, 0.06);
+            color: #eef7ff;
+            font-size: 0.76rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+        }
+
+        .project-signal-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 10px;
+        }
+
+        .project-signal-card {
+            min-width: 0;
+            padding: 14px 12px;
+            border-radius: 18px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            background: rgba(255, 255, 255, 0.04);
+            backdrop-filter: blur(8px);
+        }
+
+        .project-signal-card small {
+            display: block;
+            margin-bottom: 8px;
+            color: var(--muted);
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+        }
+
+        .project-signal-card strong {
+            display: block;
+            color: #f5fbff;
+            font-size: 1rem;
+            line-height: 1.28;
+        }
+
+        .project-signal-meter {
+            width: 100%;
+            height: 10px;
+            overflow: hidden;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.07);
+        }
+
+        .project-signal-meter span {
+            display: block;
+            height: 100%;
+            width: var(--meter, 72%);
+            border-radius: inherit;
+            background: linear-gradient(90deg, var(--accent), #80d8ff 55%, rgba(255, 138, 92, 0.92));
+        }
+
+        .project-signal-note {
+            margin: 0;
+            color: #dbe9f7;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .project-showcase--secondary {
+            margin-top: 18px;
         }
 
         .project-feature:hover .project-visual {
@@ -1960,10 +2114,38 @@
             stroke-linejoin: round;
         }
 
+        .topbar {
+            background: rgba(5, 12, 22, 0.8);
+        }
+
+        .project-card,
+        .project-feature--card,
+        .skill-focus-card,
+        .contact-card {
+            background:
+                linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.024)),
+                rgba(255, 255, 255, 0.022);
+        }
+
+        .project-card::after,
+        .project-feature--card::after {
+            background: radial-gradient(circle, rgba(89, 240, 214, 0.1), transparent 72%);
+        }
+
+        .accent-heading {
+            text-shadow: 0 0 20px rgba(89, 240, 214, 0.14);
+        }
+
+        .project-feature--card .project-visual {
+            background:
+                radial-gradient(circle at top left, rgba(89, 240, 214, 0.14), transparent 34%),
+                radial-gradient(circle at bottom right, rgba(140, 184, 255, 0.14), transparent 30%),
+                linear-gradient(155deg, rgba(10, 22, 42, 0.96), rgba(7, 17, 32, 0.92));
+        }
+
         @media (max-width: 1080px) {
 
             .hero,
-            .about-grid,
             .contact-grid,
             .project-grid,
             .timeline-grid {
@@ -1991,6 +2173,14 @@
             .about-layout {
                 grid-template-columns: 1fr;
                 gap: 24px;
+            }
+
+            .about-summary-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .project-showcase--grid {
+                grid-template-columns: 1fr;
             }
 
         }
@@ -2102,6 +2292,7 @@
 
             .about-card {
                 padding: 24px;
+                gap: 18px;
             }
 
             .skill-grid {
@@ -2116,6 +2307,39 @@
             .workflow-grid,
             .project-meta-grid {
                 grid-template-columns: 1fr;
+            }
+
+            .project-showcase {
+                gap: 22px;
+            }
+
+            .project-feature--card {
+                padding: 20px;
+                gap: 16px;
+            }
+
+            .project-feature--card .project-visual {
+                min-height: 190px;
+            }
+
+            .project-signal-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .section-copy,
+            .about-copy,
+            .project-copy p,
+            .project-bullets {
+                font-size: 0.96rem;
+                line-height: 1.68;
+            }
+
+            .about-role-title {
+                font-size: clamp(1.2rem, 4vw, 1.42rem);
+            }
+
+            .project-context {
+                font-size: 0.9rem;
             }
 
             .project-visual {
@@ -2231,6 +2455,40 @@
                 width: min(248px, 72vw);
             }
 
+            .project-feature--card {
+                padding: 18px;
+            }
+
+            .about-layout {
+                gap: 16px;
+            }
+
+            .project-showcase {
+                gap: 18px;
+            }
+
+            .project-feature--card .project-copy h3 {
+                font-size: clamp(1.38rem, 7vw, 1.72rem);
+            }
+
+            .project-feature--card .project-visual {
+                min-height: 176px;
+                padding: 14px;
+            }
+
+            .project-signal-grid {
+                gap: 8px;
+            }
+
+            .project-signal-card {
+                padding: 11px 10px;
+            }
+
+            .project-signal-note,
+            .project-context {
+                font-size: 0.86rem;
+            }
+
             .back-to-top {
                 right: 14px;
                 bottom: 14px;
@@ -2273,7 +2531,6 @@
             .experience-item::before,
             .contact-line,
             .marquee-chip,
-            .about-pill,
             .skill-pill,
             .stack-chip,
             .reaction-chip,
@@ -2320,12 +2577,12 @@
             <section class="hero" id="home">
                 <div>
                     <h1>Hi, I'm <span>Afroz Khan</span></h1>
-                    <p class="hero-tagline">Full-Stack Developer | Web3 Engineer | AI Workflow Explorer</p>
+                    <p class="hero-tagline">Software Engineer | Python, Django &amp; Claude AI Automation</p>
                     <p class="hero-summary">
-                        I build scalable full-stack applications with a strong focus on clean architecture, practical
-                        workflows, and reliable product delivery. My work brings together backend engineering, modern
-                        interfaces, AI-assisted automation, and Web3 development to turn complex ideas into usable
-                        software.
+                        I build scalable full-stack applications with a strong focus on Python/Django backend systems,
+                        software infrastructure, and reliable product delivery. My work spans Claude-powered
+                        automation, keyword monetization platforms, search workflows, content systems, and Web3
+                        products that turn complex ideas into usable software.
                     </p>
                     <div class="button-row">
                         <a class="button button-primary" href="#projects">View Projects</a>
@@ -2366,15 +2623,16 @@
                         systems.</span>
                 </article>
                 <article class="panel proof-card reveal-on-scroll">
-                    <span class="proof-value">Laravel</span>
+                    <span class="proof-value">Python + Django</span>
                     <span class="proof-label">Core delivery stack</span>
-                    <span class="proof-detail">Backend-heavy applications with modern UI and admin workflow
-                        support.</span>
+                    <span class="proof-detail">Backend-heavy applications with Laravel support, APIs, admin
+                        workflows, async jobs, and dashboard support.</span>
                 </article>
                 <article class="panel proof-card reveal-on-scroll">
-                    <span class="proof-value">AI + Ads</span>
+                    <span class="proof-value">Claude AI + Automation</span>
                     <span class="proof-label">Automation-first work</span>
-                    <span class="proof-detail">Prompt pipelines, content tooling, and Google/Bing ads operations.</span>
+                    <span class="proof-detail">Prompt pipelines, content tooling, instant pages, and keyword-driven
+                        monetization workflows.</span>
                 </article>
                 <article class="panel proof-card reveal-on-scroll">
                     <span class="proof-value">Web3</span>
@@ -2392,10 +2650,14 @@
                         <span class="marquee-chip">Loan Management Systems</span>
                         <span class="marquee-chip">Microservices Architecture</span>
                         <span class="marquee-chip">Blockchain Wallet Systems</span>
+                        <span class="marquee-chip">Keyword Monetization Platforms</span>
+                        <span class="marquee-chip">Instant Page Systems</span>
+                        <span class="marquee-chip">A/B Testing Infrastructure</span>
+                        <span class="marquee-chip">Postback &amp; Revenue Reporting</span>
                         <span class="marquee-chip">Bulk Article Tooling</span>
                         <span class="marquee-chip">Google Ads API Workflows</span>
-                        <span class="marquee-chip">Bing Ads Automation</span>
-                        <span class="marquee-chip">AI-Assisted Development</span>
+                        <span class="marquee-chip">Bing Search Ads Platform</span>
+                        <span class="marquee-chip">Claude AI Automation</span>
                         <span class="marquee-chip">Automation Pipelines</span>
                     </div>
                     <div class="marquee-group" aria-hidden="true">
@@ -2404,10 +2666,14 @@
                         <span class="marquee-chip">Loan Management Systems</span>
                         <span class="marquee-chip">Microservices Architecture</span>
                         <span class="marquee-chip">Blockchain Wallet Systems</span>
+                        <span class="marquee-chip">Keyword Monetization Platforms</span>
+                        <span class="marquee-chip">Instant Page Systems</span>
+                        <span class="marquee-chip">A/B Testing Infrastructure</span>
+                        <span class="marquee-chip">Postback &amp; Revenue Reporting</span>
                         <span class="marquee-chip">Bulk Article Tooling</span>
                         <span class="marquee-chip">Google Ads API Workflows</span>
-                        <span class="marquee-chip">Bing Ads Automation</span>
-                        <span class="marquee-chip">AI-Assisted Development</span>
+                        <span class="marquee-chip">Bing Search Ads Platform</span>
+                        <span class="marquee-chip">Claude AI Automation</span>
                         <span class="marquee-chip">Automation Pipelines</span>
                     </div>
                 </div>
@@ -2418,55 +2684,42 @@
                     <h2 class="section-title accent-heading">About Me</h2>
                 </div>
 
-                <article class="panel about-card reveal-on-scroll">
+                <article class="project-feature project-feature--card about-card reveal-on-scroll">
+                    <div class="about-role">
+                        <p class="about-role-label">Current Role</p>
+                        <h3 class="about-role-title">Software Engineer · AI Automation Engineer</h3>
+                    </div>
                     <div class="about-layout">
-                        <div>
-                            <p class="about-side-label">Current Role</p>
-                            <h3 class="about-side-title">Software Engineer</h3>
-                            <p class="about-side-company">Dinero Software</p>
-                            <p class="about-side-copy">
-                                Currently building automation-heavy products at Dinero Software, including a bulk
-                                article creation platform and optimizer tools for Bing Ads and Google Ads. My work is
-                                focused on scalable architecture, clean backend flows, and systems that reduce manual
-                                effort for content and campaign operations.
-                            </p>
-                            <p class="about-side-copy">
-                                I work across product logic, admin workflows, AI response handling, prompt-driven
-                                pipelines, and release-ready implementation, with an emphasis on turning repetitive
-                                tasks into reliable software processes.
-                            </p>
-                        </div>
+                        <p class="about-copy about-copy--strong about-intro">
+                            Currently building backend-heavy products across search workflows, keyword monetization,
+                            AI-assisted content tooling, and internal automation with a focus on scalable
+                            architecture, clean backend flows, and systems that reduce manual effort.
+                        </p>
 
-                        <div class="about-main">
-                            <p class="about-main-copy">
-                                I’m a Full-Stack Developer with 5+ years of experience building scalable web
-                                applications, internal tools, blockchain products, and automation-first systems.
-                            </p>
-                            <p class="about-main-copy">
-                                I work with Laravel, React.js, Vue.js, MySQL, PostgreSQL, Docker, AWS, and Web3 across
-                                enterprise platforms, custom workflows, wallets, and ad-optimization tools.
-                            </p>
-                            <p class="about-main-copy">
-                                I also build AI-driven automation with vector integration, structured content
-                                pipelines, response validation, and agent-based workflows.
-                            </p>
-                            <p class="about-main-copy">
-                                Tools like ChatGPT-5, and Claude AI help me move faster and
-                                build more efficiently.
-                            </p>
-                            <div class="about-pills" aria-label="About focus areas">
-                                <span class="about-pill">Dinero Software</span>
-                                <span class="about-pill">Bulk Article Tool</span>
-                                <span class="about-pill">Bing Ads Optimizer</span>
-                                <span class="about-pill">Google Ads Optimizer</span>
-                                <span class="about-pill">Laravel</span>
-                                <span class="about-pill">React.js</span>
-                                <span class="about-pill">Vue.js</span>
-                                <span class="about-pill">AWS</span>
-                                <span class="about-pill">Web3</span>
-                                <span class="about-pill">AI Automation</span>
-                                <span class="about-pill">Prompt Engineering</span>
-                                <span class="about-pill">AI Workflows</span>
+                        <div class="project-meta-grid about-summary-grid" aria-label="About summary">
+                            <div class="project-meta-item">
+                                <span>Focus</span>
+                                <strong>Search workflows, keyword monetization, internal automation, and AI-assisted content systems.</strong>
+                            </div>
+                            <div class="project-meta-item">
+                                <span>Engineering</span>
+                                <strong>Product logic, admin workflows, reporting systems, API integrations, and release-ready backend delivery.</strong>
+                            </div>
+                            <div class="project-meta-item">
+                                <span>Experience</span>
+                                <strong>5+ years building scalable web applications, internal tools, blockchain products, and automation-first systems.</strong>
+                            </div>
+                            <div class="project-meta-item">
+                                <span>Core Stack</span>
+                                <strong>Python, Django, Laravel, React.js, Vue.js, MySQL, PostgreSQL, Redis, Docker, and AWS.</strong>
+                            </div>
+                            <div class="project-meta-item">
+                                <span>AI Automation</span>
+                                <strong>Claude AI, OpenAI, vector integration, structured pipelines, response validation, and agent workflows.</strong>
+                            </div>
+                            <div class="project-meta-item">
+                                <span>Delivery Style</span>
+                                <strong>Turn repetitive work into reliable product systems that help teams move faster.</strong>
                             </div>
                         </div>
                     </div>
@@ -2477,21 +2730,29 @@
                 <div class="section-head section-head-centered reveal-on-scroll">
                     <h2 class="section-title accent-heading">Skills</h2>
                     <p class="section-copy">
-                        Core technologies, tools, and product areas I use across backend systems, frontend delivery,
-                        AI automation, and Web3 workflows.
+                        Core technologies, tools, and product areas I use across Python/Django backend systems,
+                        Claude-powered AI automation, monetization platforms, frontend delivery, and Web3 workflows.
                     </p>
                 </div>
 
                 <article class="panel skill-stack-card reveal-on-scroll">
                     <h3 class="skill-stack-title">Technology Stack &amp; Tools</h3>
                     <div class="skill-pill-cloud" aria-label="Technology stack and tools">
+                        <span class="skill-pill">Python</span>
+                        <span class="skill-pill">Django</span>
+                        <span class="skill-pill">Claude AI</span>
+                        <span class="skill-pill">AI Automation</span>
+                        <span class="skill-pill">Django REST Framework</span>
                         <span class="skill-pill">Laravel</span>
                         <span class="skill-pill">PHP</span>
                         <span class="skill-pill">React.js</span>
                         <span class="skill-pill">Vue.js</span>
                         <span class="skill-pill">JavaScript</span>
                         <span class="skill-pill">MySQL</span>
+                        <span class="skill-pill">PostgreSQL</span>
                         <span class="skill-pill">Redis</span>
+                        <span class="skill-pill">Celery</span>
+                        <span class="skill-pill">Kafka</span>
                         <span class="skill-pill">Docker</span>
                         <span class="skill-pill">AWS</span>
                         <span class="skill-pill">Git</span>
@@ -2505,42 +2766,50 @@
                         <span class="skill-pill">Crypto Wallets</span>
                         <span class="skill-pill">Blockchain</span>
                         <span class="skill-pill">REST APIs</span>
-                        <span class="skill-pill">Bing Ads</span>
-                        <span class="skill-pill">Google Ads</span>
+                        <span class="skill-pill">Software Infrastructure</span>
+                        <span class="skill-pill">Bing Ads Optimizer</span>
+                        <span class="skill-pill">Bing Search Ads</span>
+                        <span class="skill-pill">Google Ads Optimizer</span>
                         <span class="skill-pill">Bulk Article Tool</span>
+                        <span class="skill-pill">Keyword Block Manager</span>
+                        <span class="skill-pill">Keyword Monetization</span>
+                        <span class="skill-pill">Instant Pages</span>
+                        <span class="skill-pill">A/B Testing</span>
                         <span class="skill-pill">Vector Search</span>
                         <span class="skill-pill">Vector Integration</span>
                         <span class="skill-pill">PGVector</span>
                         <span class="skill-pill">Cursor AI</span>
                         <span class="skill-pill">Augment AI</span>
-                        <span class="skill-pill">ChatGPT-5</span>
-                        <span class="skill-pill">Claude AI</span>
+                        <span class="skill-pill">OpenAI</span>
                         <span class="skill-pill">Prompt Engineering</span>
                     </div>
                 </article>
 
                 <div class="skill-focus-grid">
                     <article class="skill-focus-card reveal-on-scroll">
-                        <div class="skill-focus-mark">LP</div>
-                        <h3>Laravel &amp; PHP</h3>
-                        <p>REST APIs, workflow logic, reusable service layers, and business-ready backend systems.</p>
-                    </article>
-
-                    <article class="skill-focus-card reveal-on-scroll">
-                        <div class="skill-focus-mark">RV</div>
-                        <h3>React &amp; Vue.js</h3>
-                        <p>Responsive interfaces, dashboard systems, and product workflows built for real teams.</p>
-                    </article>
-
-                    <article class="skill-focus-card reveal-on-scroll">
-                        <div class="skill-focus-mark">AA</div>
-                        <h3>Ads &amp; AI Automation</h3>
-                        <p>Bing Ads, Google Ads, keyword flows, article tooling, and structured automation pipelines.
+                        <div class="skill-focus-mark">BE</div>
+                        <h3>Backend &amp; APIs</h3>
+                        <p>Python, Django, DRF, Laravel, async jobs, admin workflows, and production-ready backend
+                            systems.
                         </p>
                     </article>
 
                     <article class="skill-focus-card reveal-on-scroll">
-                        <div class="skill-focus-mark">VS</div>
+                        <div class="skill-focus-mark">FE</div>
+                        <h3>Frontend Delivery</h3>
+                        <p>Responsive interfaces, dashboard systems, and product workflows built for real teams.</p>
+                    </article>
+
+                    <article class="skill-focus-card reveal-on-scroll">
+                        <div class="skill-focus-mark">AI</div>
+                        <h3>Claude AI &amp; Automation</h3>
+                        <p>Prompt orchestration, content pipelines, keyword flows, instant pages, and structured
+                            automation systems tied to real business workflows.
+                        </p>
+                    </article>
+
+                    <article class="skill-focus-card reveal-on-scroll">
+                        <div class="skill-focus-mark">W3</div>
                         <h3>Web3 &amp; Vector Search</h3>
                         <p>Vector search, vector integration, wallets, smart contracts, and blockchain product support.
                         </p>
@@ -2552,309 +2821,303 @@
                 <div class="section-head section-head-centered reveal-on-scroll">
                     <h2 class="section-title accent-heading">Projects</h2>
                     <p class="section-copy">
-                        Selected products built around content automation, ad optimizer workflows, crypto products,
-                        and scalable engagement platforms.
+                        Current SearchIQ product work, plus earlier full-stack products across automation,
+                        monetization, search workflows, and Web3.
                     </p>
                 </div>
 
-                <div class="project-showcase">
-                    <article class="project-feature reveal-on-scroll">
-                        <div class="project-visual project-visual--content" aria-hidden="true">
-                            <div class="browser-shell">
-                                <div class="browser-top">
-                                    <span></span>
-                                    <span></span>
-                                    <span></span>
+                <div class="project-collection-head reveal-on-scroll">
+                    <span class="timeline-meta">Current SearchIQ Product Line</span>
+                    <p class="section-copy project-collection-copy">
+                        These are the same core products I have been building since 2024, now continuing under
+                        SearchIQ with the same delivery focus and product ownership.
+                    </p>
+                </div>
+
+                <div class="project-showcase project-showcase--grid">
+                    <article class="project-feature project-feature--card reveal-on-scroll">
+                        <div class="project-visual" aria-hidden="true">
+                            <div class="project-signal-top">
+                                <span class="project-signal-badge">SearchIQ</span>
+                                <span class="project-signal-badge">Live Product</span>
+                            </div>
+                            <div class="project-signal-grid">
+                                <div class="project-signal-card">
+                                    <small>Input</small>
+                                    <strong>Phrase</strong>
                                 </div>
-                                <div class="browser-stage">
-                                    <div class="draft-column">
-                                        <div class="draft-card">
-                                            <strong>Phrase Input</strong>
-                                            <div class="draft-lines">
-                                                <span></span>
-                                                <span class="short"></span>
-                                            </div>
-                                        </div>
-                                        <div class="draft-card">
-                                            <strong>AI Article Flow</strong>
-                                            <div class="draft-lines">
-                                                <span></span>
-                                                <span></span>
-                                                <span class="short"></span>
-                                            </div>
-                                        </div>
-                                        <div class="draft-card">
-                                            <strong>Featured Assets</strong>
-                                            <div class="draft-lines">
-                                                <span></span>
-                                                <span class="short"></span>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="publish-side">
-                                        <span class="publish-tag publish-tag--top">AI Draft</span>
-                                        <div class="publish-orb">WP</div>
-                                        <span class="publish-tag publish-tag--bottom">Push to Publish</span>
-                                    </div>
+                                <div class="project-signal-card">
+                                    <small>Engine</small>
+                                    <strong>LLM Drafts</strong>
+                                </div>
+                                <div class="project-signal-card">
+                                    <small>Publish</small>
+                                    <strong>WordPress</strong>
                                 </div>
                             </div>
+                            <div class="project-signal-meter"><span style="--meter: 86%;"></span></div>
+                            <p class="project-signal-note">Content workflow from phrase input to publish-ready article delivery.</p>
                         </div>
 
                         <div class="project-copy">
                             <span class="project-type">AI Content Automation</span>
-                            <h3>Bulk Article Tool for WordPress Publishing</h3>
-                            <div class="project-meta-grid">
-                                <div class="project-meta-item">
-                                    <span>Role</span>
-                                    <strong>Full-Stack Developer</strong>
-                                </div>
-                                <div class="project-meta-item">
-                                    <span>Timeline</span>
-                                    <strong>2025 - Present</strong>
-                                </div>
-                                <div class="project-meta-item">
-                                    <span>Domain</span>
-                                    <strong>Content Automation</strong>
-                                </div>
-                            </div>
+                            <h3>Bulk Article Tool</h3>
+                            <p class="project-context">SearchIQ India Pvt Ltd · Software Engineer · 2024 - Present</p>
                             <p>
-                                Built a bulk article creation platform that generates structured content, prepares
-                                publishing assets, and pushes approved articles directly to WordPress through a
-                                repeatable workflow.
+                                A structured content system that turns one phrase into keywords, article drafts,
+                                assets, and WordPress-ready publishing steps.
                             </p>
                             <ul class="project-bullets">
-                                <li>AI-driven keyword and article generation flows from a single phrase input</li>
-                                <li>WordPress publishing integration for direct article creation and delivery</li>
-                                <li>Featured image, prompt, and content steps managed in one pipeline</li>
-                                <li>Debug-friendly process tracking with timings, counts, and response visibility</li>
+                                <li>Runs prompt, keyword, article, and asset steps in one repeatable workflow</li>
+                                <li>Publishes approved drafts directly to WordPress for faster content operations</li>
+                                <li>Keeps timings, counts, and response visibility clear for debugging and review</li>
                             </ul>
                             <div class="stack-list">
                                 <span class="stack-chip">Laravel</span>
                                 <span class="stack-chip">WordPress</span>
-                                <span class="stack-chip">OpenAI</span>
+                                <span class="stack-chip">LLM Workflows</span>
                                 <span class="stack-chip">Automation</span>
                                 <span class="stack-chip">Content Pipelines</span>
                             </div>
                         </div>
                     </article>
 
-                    <article class="project-feature project-feature--reverse reveal-on-scroll">
-                        <div class="project-copy">
-                            <span class="project-type">Ads Optimization Platform</span>
-                            <h3>Google Ads &amp; Bing Ads Optimizers</h3>
-                            <div class="project-meta-grid">
-                                <div class="project-meta-item">
-                                    <span>Role</span>
-                                    <strong>Full-Stack Developer</strong>
+                    <article class="project-feature project-feature--card reveal-on-scroll">
+                        <div class="project-visual" aria-hidden="true">
+                            <div class="project-signal-top">
+                                <span class="project-signal-badge">SearchIQ</span>
+                                <span class="project-signal-badge">Live Product</span>
+                            </div>
+                            <div class="project-signal-grid">
+                                <div class="project-signal-card">
+                                    <small>Core</small>
+                                    <strong>Blocks</strong>
                                 </div>
-                                <div class="project-meta-item">
-                                    <span>Timeline</span>
-                                    <strong>2025 - Present</strong>
+                                <div class="project-signal-card">
+                                    <small>Flow</small>
+                                    <strong>Profiles</strong>
                                 </div>
-                                <div class="project-meta-item">
-                                    <span>Domain</span>
-                                    <strong>Ads Automation</strong>
+                                <div class="project-signal-card">
+                                    <small>Tests</small>
+                                    <strong>A/B</strong>
                                 </div>
                             </div>
-                            <p>
-                                Built and maintained optimizer platforms that create, update, and manage campaigns
-                                using Google and Bing REST APIs, with strong focus on bulk operations, campaign
-                                workflows, and operational speed.
-                            </p>
-                            <ul class="project-bullets">
-                                <li>Campaign creation and maintenance through Google Ads and Bing Ads APIs</li>
-                                <li>Bulk keyword, ad group, and optimization workflows for repeatable operations</li>
-                                <li>Structured API handling for updates, validation, and campaign-level actions</li>
-                                <li>Operator-friendly tooling built to reduce manual campaign management effort</li>
-                            </ul>
-                            <div class="stack-list">
-                                <span class="stack-chip">Laravel</span>
-                                <span class="stack-chip">Google Ads</span>
-                                <span class="stack-chip">Bing Ads</span>
-                                <span class="stack-chip">REST APIs</span>
-                                <span class="stack-chip">Automation</span>
-                            </div>
+                            <div class="project-signal-meter"><span style="--meter: 82%;"></span></div>
+                            <p class="project-signal-note">Hosted keyword block delivery with monetization-aware control layers.</p>
                         </div>
 
-                        <div class="project-visual project-visual--ads" aria-hidden="true">
-                            <div class="campaign-shell">
-                                <div class="metric-row">
-                                    <div class="metric-card">
-                                        <small>Campaigns</small>
-                                        <strong>Bulk</strong>
-                                    </div>
-                                    <div class="metric-card">
-                                        <small>Sync</small>
-                                        <strong>Live</strong>
-                                    </div>
-                                    <div class="metric-card">
-                                        <small>APIs</small>
-                                        <strong>2x</strong>
-                                    </div>
-                                </div>
-                                <div class="chart-box">
-                                    <div class="bars">
-                                        <span style="--h: 48%;"></span>
-                                        <span style="--h: 68%;"></span>
-                                        <span style="--h: 54%;"></span>
-                                        <span style="--h: 82%;"></span>
-                                        <span style="--h: 64%;"></span>
-                                    </div>
-                                    <div class="api-tags">
-                                        <div class="api-tile">
-                                            <strong>Google API</strong>
-                                            Campaign create, update, and sync workflows.
-                                        </div>
-                                        <div class="api-tile">
-                                            <strong>Bing API</strong>
-                                            Keyword and campaign maintenance operations.
-                                        </div>
-                                        <div class="api-tile">
-                                            <strong>Optimizer</strong>
-                                            Bulk actions with structured validation layers.
-                                        </div>
-                                    </div>
-                                </div>
+                        <div class="project-copy">
+                            <span class="project-type">Publisher Monetization Platform</span>
+                            <h3>Keyword Block Manager</h3>
+                            <p class="project-context">SearchIQ India Pvt Ltd · Software Engineer · 2024 - Present</p>
+                            <p>
+                                A Django platform for managing keyword blocks across categories, profiles, slots,
+                                themes, postbacks, and monetized delivery rules.
+                            </p>
+                            <ul class="project-bullets">
+                                <li>Handles category, block, slot, theme, and weighted keyword configuration</li>
+                                <li>Supports routing, admin workflows, A/B testing, and sync processes</li>
+                                <li>Maintains tracking, reporting, and delivery logic across monetization tiers</li>
+                            </ul>
+                            <div class="stack-list">
+                                <span class="stack-chip">Python</span>
+                                <span class="stack-chip">Django</span>
+                                <span class="stack-chip">DRF</span>
+                                <span class="stack-chip">Celery</span>
+                                <span class="stack-chip">Redis</span>
+                                <span class="stack-chip">Monetization</span>
                             </div>
                         </div>
                     </article>
 
-                    <article class="project-feature reveal-on-scroll">
-                        <div class="project-visual project-visual--wallet" aria-hidden="true">
-                            <div class="wallet-shell">
-                                <div class="wallet-topbar">
-                                    <div class="wallet-brand">
-                                        <div class="wallet-brand-badge">MW</div>
-                                        <div class="wallet-brand-copy">
-                                            <strong>Wallet Platform</strong>
-                                            <span>Multi-chain crypto product</span>
-                                        </div>
-                                    </div>
-                                    <div class="wallet-status">Secure Sync</div>
+                    <article class="project-feature project-feature--card reveal-on-scroll">
+                        <div class="project-visual" aria-hidden="true">
+                            <div class="project-signal-top">
+                                <span class="project-signal-badge">SearchIQ</span>
+                                <span class="project-signal-badge">Launch Flow</span>
+                            </div>
+                            <div class="project-signal-grid">
+                                <div class="project-signal-card">
+                                    <small>Prompt</small>
+                                    <strong>Profiles</strong>
                                 </div>
-
-                                <div class="wallet-network-row">
-                                    <span class="wallet-network">Ethereum</span>
-                                    <span class="wallet-network">Polygon</span>
-                                    <span class="wallet-network">BSC</span>
-                                    <span class="wallet-network">Custom Chains</span>
+                                <div class="project-signal-card">
+                                    <small>Build</small>
+                                    <strong>Templates</strong>
                                 </div>
-
-                                <div class="wallet-body">
-                                    <div class="wallet-phone">
-                                        <div class="wallet-screen">
-                                            <div class="wallet-balance">
-                                                <small>Total Balance</small>
-                                                <strong>$48,240</strong>
-                                                <span>Multi-chain assets synced</span>
-                                            </div>
-                                            <div class="wallet-actions">
-                                                <div class="wallet-action">Send</div>
-                                                <div class="wallet-action">Receive</div>
-                                                <div class="wallet-action">QR Transfer</div>
-                                                <div class="wallet-action">Import</div>
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                    <div class="wallet-side">
-                                        <div class="wallet-side-card">
-                                            <strong>QR Transfer</strong>
-                                            <div class="wallet-qr"></div>
-                                        </div>
-
-                                        <div class="wallet-side-card">
-                                            <strong>Wallet Operations</strong>
-                                            <div class="wallet-list">
-                                                <div class="wallet-list-item">
-                                                    <span>Transaction Monitor</span>
-                                                    <strong>Live</strong>
-                                                </div>
-                                                <div class="wallet-list-item">
-                                                    <span>Mnemonic Import</span>
-                                                    <strong>Enabled</strong>
-                                                </div>
-                                                <div class="wallet-list-item">
-                                                    <span>Key Management</span>
-                                                    <strong>Secure</strong>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
+                                <div class="project-signal-card">
+                                    <small>Output</small>
+                                    <strong>Instant Pages</strong>
                                 </div>
                             </div>
+                            <div class="project-signal-meter"><span style="--meter: 84%;"></span></div>
+                            <p class="project-signal-note">Fast page-launch workflow with reusable prompts, templates, and keyword setup.</p>
+                        </div>
+
+                        <div class="project-copy">
+                            <span class="project-type">Instant Page Generation</span>
+                            <h3>Instant Pages Platform</h3>
+                            <p class="project-context">SearchIQ India Pvt Ltd · Software Engineer · 2024 - Present</p>
+                            <p>
+                                A Django-based instant page system built around templates, prompts, profiles,
+                                dependencies, and AI-assisted keyword generation.
+                            </p>
+                            <ul class="project-bullets">
+                                <li>Drives prompt, template, and profile-based page generation flows</li>
+                                <li>Supports dependencies, reusable configuration, and admin controls</li>
+                                <li>Aligns instant launches with experiments, routing, and repeatable setup steps</li>
+                            </ul>
+                            <div class="stack-list">
+                                <span class="stack-chip">Python</span>
+                                <span class="stack-chip">Django</span>
+                                <span class="stack-chip">Prompt Engineering</span>
+                                <span class="stack-chip">LLM Workflows</span>
+                                <span class="stack-chip">Instant Pages</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-feature project-feature--card reveal-on-scroll">
+                        <div class="project-visual" aria-hidden="true">
+                            <div class="project-signal-top">
+                                <span class="project-signal-badge">SearchIQ</span>
+                                <span class="project-signal-badge">Search Traffic</span>
+                            </div>
+                            <div class="project-signal-grid">
+                                <div class="project-signal-card">
+                                    <small>Layout</small>
+                                    <strong>Subids</strong>
+                                </div>
+                                <div class="project-signal-card">
+                                    <small>Fallback</small>
+                                    <strong>LLM Keywords</strong>
+                                </div>
+                                <div class="project-signal-card">
+                                    <small>Reports</small>
+                                    <strong>Hourly Stats</strong>
+                                </div>
+                            </div>
+                            <div class="project-signal-meter"><span style="--meter: 80%;"></span></div>
+                            <p class="project-signal-note">Bing search layout, fallback keyword, telemetry, and reporting workflow.</p>
+                        </div>
+
+                        <div class="project-copy">
+                            <span class="project-type">Search Monetization &amp; Reporting</span>
+                            <h3>Bing Search Ads</h3>
+                            <p class="project-context">SearchIQ India Pvt Ltd · Software Engineer · 2024 - Present</p>
+                            <p>
+                                A Django-based Bing Search Ads platform covering shopping search layouts, fallback
+                                keyword flows, telemetry, and reporting pipelines.
+                            </p>
+                            <ul class="project-bullets">
+                                <li>Manages adunit, subid, and search layout flows for Bing search experiences</li>
+                                <li>Uses keyword pools, semantic search, and LLM generation for fallback keywords</li>
+                                <li>Supports click, search, hourly telemetry, and reporting-focused admin workflows</li>
+                            </ul>
+                            <div class="stack-list">
+                                <span class="stack-chip">Python</span>
+                                <span class="stack-chip">Django</span>
+                                <span class="stack-chip">MySQL</span>
+                                <span class="stack-chip">Redis</span>
+                                <span class="stack-chip">LLM Keywords</span>
+                                <span class="stack-chip">Reporting</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="project-collection-head reveal-on-scroll">
+                    <span class="timeline-meta">Earlier Product Work</span>
+                    <p class="section-copy project-collection-copy">
+                        Additional full-stack products that show breadth across blockchain, wallets, social platforms,
+                        and high-traffic backend systems.
+                    </p>
+                </div>
+
+                <div class="project-showcase project-showcase--grid project-showcase--secondary">
+                    <article class="project-feature project-feature--card project-feature--legacy reveal-on-scroll">
+                        <div class="project-visual" aria-hidden="true">
+                            <div class="project-signal-top">
+                                <span class="project-signal-badge">Xanax</span>
+                                <span class="project-signal-badge">Web3 Product</span>
+                            </div>
+                            <div class="project-signal-grid">
+                                <div class="project-signal-card">
+                                    <small>Chains</small>
+                                    <strong>Multi-Chain</strong>
+                                </div>
+                                <div class="project-signal-card">
+                                    <small>Flow</small>
+                                    <strong>Transfers</strong>
+                                </div>
+                                <div class="project-signal-card">
+                                    <small>Ops</small>
+                                    <strong>Wallet APIs</strong>
+                                </div>
+                            </div>
+                            <div class="project-signal-meter"><span style="--meter: 78%;"></span></div>
+                            <p class="project-signal-note">Wallet operations, QR transfers, monitoring, and chain integration.</p>
                         </div>
 
                         <div class="project-copy">
                             <span class="project-type">Crypto Platform &amp; Wallet</span>
                             <h3>Multi-Chain Crypto Platform &amp; Wallet</h3>
-                            <div class="project-meta-grid">
-                                <div class="project-meta-item">
-                                    <span>Role</span>
-                                    <strong>Full-Stack Developer</strong>
-                                </div>
-                                <div class="project-meta-item">
-                                    <span>Timeline</span>
-                                    <strong>2021 - 2024</strong>
-                                </div>
-                                <div class="project-meta-item">
-                                    <span>Domain</span>
-                                    <strong>Crypto Platform</strong>
-                                </div>
-                            </div>
+                            <p class="project-context">Xanax Technology · Full Stack Software Developer · 2020 - 2023</p>
                             <p>
-                                Built a secure crypto platform and multi-chain wallet ecosystem supporting Ethereum,
-                                Polygon, Binance Smart Chain, and custom blockchain networks. Focused on transaction
-                                security, wallet management, QR transfers, and real-time blockchain activity.
+                                A secure crypto platform and wallet ecosystem supporting multiple chains, QR transfers,
+                                transaction activity, and wallet operations.
                             </p>
                             <ul class="project-bullets">
-                                <li>Multi-chain wallet and platform integration</li>
-                                <li>Private/Public key management systems</li>
-                                <li>QR-based secure transaction flow</li>
-                                <li>Real-time blockchain transaction monitoring</li>
-                                <li>Wallet import/export with mnemonic support</li>
-                                <li>Backend APIs for balances, transfers, and activity</li>
+                                <li>Built multi-chain wallet and backend API support</li>
+                                <li>Handled keys, mnemonic import, and QR-based transaction flows</li>
+                                <li>Supported balances, transfers, and real-time blockchain activity</li>
                             </ul>
                             <div class="stack-list">
                                 <span class="stack-chip">Node.js</span>
                                 <span class="stack-chip">Web3.js</span>
                                 <span class="stack-chip">Ethers.js</span>
                                 <span class="stack-chip">Blockchain</span>
-                                <span class="stack-chip">Crypto Platform</span>
                                 <span class="stack-chip">Wallet APIs</span>
                             </div>
                         </div>
                     </article>
 
-                    <article class="project-feature project-feature--reverse reveal-on-scroll">
+                    <article class="project-feature project-feature--card project-feature--legacy reveal-on-scroll">
+                        <div class="project-visual" aria-hidden="true">
+                            <div class="project-signal-top">
+                                <span class="project-signal-badge">Xanax</span>
+                                <span class="project-signal-badge">Scale Build</span>
+                            </div>
+                            <div class="project-signal-grid">
+                                <div class="project-signal-card">
+                                    <small>Users</small>
+                                    <strong>Realtime</strong>
+                                </div>
+                                <div class="project-signal-card">
+                                    <small>Rewards</small>
+                                    <strong>Crypto Loop</strong>
+                                </div>
+                                <div class="project-signal-card">
+                                    <small>Traffic</small>
+                                    <strong>50K+</strong>
+                                </div>
+                            </div>
+                            <div class="project-signal-meter"><span style="--meter: 83%;"></span></div>
+                            <p class="project-signal-note">Social engagement platform with reward logic and high-volume APIs.</p>
+                        </div>
+
                         <div class="project-copy">
                             <span class="project-type">Social &amp; Crypto Platform</span>
                             <h3>Sirius Sync Ecosystem</h3>
-                            <div class="project-meta-grid">
-                                <div class="project-meta-item">
-                                    <span>Role</span>
-                                    <strong>Full-Stack Developer</strong>
-                                </div>
-                                <div class="project-meta-item">
-                                    <span>Timeline</span>
-                                    <strong>2021 - 2024</strong>
-                                </div>
-                                <div class="project-meta-item">
-                                    <span>Domain</span>
-                                    <strong>Social + Rewards</strong>
-                                </div>
-                            </div>
+                            <p class="project-context">Xanax Technology · Full Stack Software Developer · 2020 - 2023</p>
                             <p>
-                                Built a scalable social media ecosystem integrated with reward systems, crypto wallet
-                                infrastructure, engagement systems, and high-performance APIs. Designed to support
-                                large-scale user interactions and real-time features.
+                                A scalable social and rewards ecosystem built for engagement features, wallet-linked
+                                rewards, and high-performance backend APIs.
                             </p>
                             <ul class="project-bullets">
-                                <li>High-performance API architecture</li>
-                                <li>Real-time user engagement systems</li>
-                                <li>Integrated crypto reward ecosystem</li>
-                                <li>Scalable backend infrastructure</li>
-                                <li>50k+ daily request handling capability</li>
+                                <li>Built real-time user engagement and reward-linked platform features</li>
+                                <li>Designed scalable backend flows for social interactions and API traffic</li>
+                                <li>Supported a crypto reward loop with strong platform health and stability</li>
                             </ul>
                             <div class="stack-list">
                                 <span class="stack-chip">Laravel</span>
@@ -2862,92 +3125,6 @@
                                 <span class="stack-chip">MySQL</span>
                                 <span class="stack-chip">Real-time APIs</span>
                                 <span class="stack-chip">Crypto Rewards</span>
-                            </div>
-                        </div>
-
-                        <div class="project-visual project-visual--social" aria-hidden="true">
-                            <div class="social-shell">
-                                <div class="social-topbar">
-                                    <div class="social-brand">
-                                        <div class="social-brand-badge">SS</div>
-                                        <div class="social-brand-copy">
-                                            <strong>Sirius Sync</strong>
-                                            <span>Social + rewards ecosystem</span>
-                                        </div>
-                                    </div>
-                                    <div class="social-status">Live Engagement</div>
-                                </div>
-
-                                <div class="social-body">
-                                    <div class="feed-column">
-                                        <div class="feed-card">
-                                            <div class="feed-meta">
-                                                <div class="feed-avatar"></div>
-                                                <div class="feed-meta-copy">
-                                                    <strong>Creator Rewards Feed</strong>
-                                                    <span>Realtime engagement activity</span>
-                                                </div>
-                                            </div>
-                                            <div class="feed-lines">
-                                                <span></span>
-                                                <span></span>
-                                                <span class="short"></span>
-                                            </div>
-                                            <div class="reaction-row">
-                                                <span class="reaction-chip">Wallet Linked</span>
-                                                <span class="reaction-chip">Rewards Active</span>
-                                                <span class="reaction-chip">Realtime Sync</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="feed-card">
-                                            <div class="feed-meta">
-                                                <div class="feed-avatar"></div>
-                                                <div class="feed-meta-copy">
-                                                    <strong>Community Activity</strong>
-                                                    <span>High-volume interaction flow</span>
-                                                </div>
-                                            </div>
-                                            <div class="feed-lines">
-                                                <span></span>
-                                                <span class="short"></span>
-                                                <span></span>
-                                            </div>
-                                            <div class="reaction-row">
-                                                <span class="reaction-chip">API Events</span>
-                                                <span class="reaction-chip">Reward Claims</span>
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                    <div class="social-side">
-                                        <div class="social-side-card">
-                                            <strong>Reward Loop</strong>
-                                            <div class="reward-ring">50K+</div>
-                                        </div>
-
-                                        <div class="social-side-card">
-                                            <strong>Platform Health</strong>
-                                            <div class="mini-stats">
-                                                <div class="mini-stat">
-                                                    <span>Realtime APIs</span>
-                                                    <strong>Stable</strong>
-                                                </div>
-                                                <div class="mini-progress"><span style="--w: 88%;"></span></div>
-                                                <div class="mini-stat">
-                                                    <span>User Activity</span>
-                                                    <strong>High</strong>
-                                                </div>
-                                                <div class="mini-progress"><span style="--w: 76%;"></span></div>
-                                                <div class="mini-stat">
-                                                    <span>Reward Engine</span>
-                                                    <strong>Synced</strong>
-                                                </div>
-                                                <div class="mini-progress"><span style="--w: 82%;"></span></div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
                             </div>
                         </div>
                     </article>
@@ -2997,19 +3174,28 @@
             <section class="section" id="experience">
                 <div class="section-head section-head-centered reveal-on-scroll">
                     <h2 class="section-title accent-heading">Experience</h2>
+                    <p class="section-copy">
+                        Roles across product engineering, backend systems, automation, and full-stack delivery.
+                    </p>
                 </div>
 
                 <div class="experience-timeline">
                     <article class="experience-item reveal-on-scroll">
-                        <h3 class="experience-role">Laravel Developer - <span class="experience-role-company">Dinero
-                                Software</span></h3>
-                        <p class="experience-years">2025 - Present</p>
+                        <h3 class="experience-role">Software Engineer - <span class="experience-role-company">SearchIQ
+                                India Pvt Ltd</span></h3>
+                        <p class="experience-years">Nov 2026 - Present</p>
                     </article>
 
                     <article class="experience-item reveal-on-scroll">
-                        <h3 class="experience-role">Full-Stack Developer - <span class="experience-role-company">XANAX
+                        <h3 class="experience-role">PHP Laravel Developer - <span class="experience-role-company">Dinero
+                                Software Pvt Ltd</span></h3>
+                        <p class="experience-years">Mar 2024 - Oct 2026</p>
+                    </article>
+
+                    <article class="experience-item reveal-on-scroll">
+                        <h3 class="experience-role">Full Stack Software Developer - <span class="experience-role-company">Xanax
                                 Technology</span></h3>
-                        <p class="experience-years">2021 - 2024</p>
+                        <p class="experience-years">Dec 2020 - Dec 2023</p>
                     </article>
                 </div>
             </section>
@@ -3018,8 +3204,8 @@
                 <div class="section-head section-head-centered reveal-on-scroll">
                     <h2 class="section-title accent-heading">Contact</h2>
                     <p class="section-copy">
-                        Open to full-stack development, Laravel builds, AI workflow projects, and product-focused
-                        collaboration.
+                        Open to Python/Django systems, Laravel builds, Claude or OpenAI automation, and
+                        product-focused collaboration.
                     </p>
                 </div>
 
@@ -3028,8 +3214,9 @@
                         <strong>Let&apos;s Connect</strong>
                         <h3>Available for practical product builds and modern engineering work.</h3>
                         <p>
-                            If you need support with Laravel applications, dashboards, APIs, AI-assisted workflows,
-                            content systems, or product delivery, I&apos;m happy to connect and discuss the work.
+                            If you need support with Python/Django or Laravel applications, dashboards, APIs,
+                            Claude-powered automation, content systems, or product delivery, I&apos;m happy to connect and
+                            discuss the work.
                         </p>
                         <div class="contact-actions">
                             <a class="button button-primary"
